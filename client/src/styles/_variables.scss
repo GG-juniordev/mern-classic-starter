@@ -1,0 +1,22 @@
+$primary-color: #6366f1;
+$primary-hover: #4f46e5;
+$bg-light: #ffffff;
+$text-light: #1f2937;
+$bg-dark: #111827;
+$text-dark: #f9fafb;
+$border-light: #e5e7eb;
+$border-dark: #374151;
+
+:root {
+  --bg-color: #{$bg-light};
+  --text-color: #{$text-light};
+  --border-color: #{$border-light};
+  --primary-color: #{$primary-color};
+  --primary-hover: #{$primary-hover};
+}
+
+[data-theme="dark"] {
+  --bg-color: #{$bg-dark};
+  --text-color: #{$text-dark};
+  --border-color: #{$border-dark};
+}

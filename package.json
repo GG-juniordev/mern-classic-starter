@@ -1,0 +1,12 @@
+{
+  "name": "mern-classic-starter",
+  "version": "1.0.0",
+  "description": "MERN Stack Classic Starter with Vite, Express, MongoDB, Firebase Auth and SCSS",
+  "scripts": {
+    "postinstall": "npm install --prefix client && npm install --prefix server",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
